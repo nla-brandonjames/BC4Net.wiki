@@ -1,0 +1,3 @@
+Welcome to the BC4Net wiki!
+
+BC4Net is a .NET Standard library that provides an API to BigCommerce data in the C# language. It is compatible with a range of the newest .NET Frameworks. BC4Net uses Microsoft's System.Net.Http Http Client and JSON.Net as dependencies. There are clients for every API object in BigCommerce, similar to how EntityFramework handles DbContext. For every HTTP method, if the Entity supports it, then every Client has the verb as an ending method, like GetAsync(), PutAsync(), etc. This library also supports authentication by OAuth to receive a token in the case that you're using a Single-Click application.
